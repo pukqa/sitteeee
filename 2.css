@@ -1,0 +1,332 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin:0;
+    background: url(IMG/stardewbackground.png) no-repeat fixed center center / cover;
+}
+
+/* Весь контент,чтобы праивльно разметсить */
+.container_all {
+    display: flex;
+    flex-direction: column;
+}
+/* Общий контейнер шапки */
+#main-header {
+    min-height: 900px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+}
+
+/* иконка */
+.main-logo {
+    width: 400px; 
+    transition: 0.3s ease;
+}
+/* иконка при наведении */
+.main-logo:hover {
+    transform: scale(1.02); 
+}
+/* контейнер для нав */
+.nav-board {
+    background: #7d4a27;
+    border: 4px solid #eeb43f; 
+    border-radius: 15px;
+    padding: 10px 40px;
+    margin-top: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.6);
+}
+/* работа с списком */
+.nav-board ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+}
+/* работа с текст-ссылка */
+.nav-board a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 0px #000;
+    transition: 0.2s;
+}
+/* текст-ссылка при наведегии */
+.nav-board a:hover {
+    color: #ffeb3b; 
+    text-shadow: 0 0 10px #ffeb3b;
+}
+
+.bottom_bg {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: -20px;
+    margin-bottom: 20px;
+    position: relative;
+}
+.bg_niz{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.content_main{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-top: -20px;
+    width: 100%;
+    height: auto;
+    background: #f9e38a;
+    flex-wrap: wrap;
+    align-content: center;
+}
+
+.content_zagalovok{
+    text-align: center;
+    max-width: 700px;
+    height: 100%;
+    margin: auto;
+}
+
+#content-title {
+    font-family: 'Nunito', sans-serif;
+    color: #0066cc;
+    font-size: 45px;
+    font-weight: 600;
+}
+#content-highcolor {
+    font-weight: bold;
+    color: #ff6633;
+}
+hr {
+    height: 6px;
+    background: url(https://stardewvalley.net/wp-content/uploads/2017/12/hrspike.png) repeat-x 0 0;
+    border: 0;   
+    margin: 20px auto; 
+}
+
+
+.photo_of_game {
+    width: 100%;
+    max-width: 960px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* чтобы листать */
+.slides-container {
+    width: 960px;        
+    height: 560px;
+    display: flex;
+    overflow: hidden; 
+    scroll-behavior: smooth;
+    border: 2px solid #7d4a27;
+    border-radius: 15px;
+    box-shadow: 0 0px 20px rgba(0,0,0,0.3);
+}
+
+
+.controls {
+    margin-bottom: 10px;
+}
+
+.controls a {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #eeb43f;
+    color: #4a2c11;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 0 5px;
+}
+.controls a:hover {
+    background: #83583b;
+    color: white;
+}
+
+
+
+.main_for_IDZ {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;      
+    margin-top: 40px;
+}
+
+.video-box video {
+    width: 100%;             
+    max-width: 400px;       
+    height: auto;
+    border: 3px solid #7d4a27;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.audio-p {
+    margin: 0; 
+    padding: 15px;
+    background: #f7f2e1; 
+    border: 2px solid #7d4a27; 
+    border-radius: 15px; 
+    max-width: 300px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+
+.table_inhabitant {
+    font-family: 'Courier New', Courier, monospace;
+    margin: 40px auto;
+    max-width: 800px;
+}
+
+table {
+    width: 100%;
+    background: #f7f2e1;
+    border: 3px solid #7d4a27;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+caption {
+    font-size: 28px;
+    color: #0066cc; 
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+td {
+    padding: 20px;
+    text-align: center; 
+    border: 2px solid #eeb43f;
+}
+
+.table_inhabitant img {
+    width: 120px; 
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid #b97446;
+    transition: 0.3s;
+    box-shadow: 0 0 20 rgba(0,0,0,0.2);
+}
+
+.table_inhabitant img:hover {
+    transform: scale(1.1);
+}
+
+
+.footer_container {
+    padding: 40px 0;
+    margin-top: 30px;
+}
+.footer_content {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;   
+    gap: 20px;         
+}
+
+.logo_sv img { 
+    width: 550px;
+    height: auto;
+}
+
+.footer_info {
+    text-align: center;     
+}
+.author_link {
+    color: #337ab7;      
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 1px dashed #020202;
+    transition: 0.3s ease;
+}
+
+.author_link:hover {
+    color: #1c4468;;
+    border-bottom-color: #243c50;;
+}
+
+
+
+
+.modal {
+    position: fixed;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background: rgba(0,0,0,0.8); 
+    z-index: 9999;
+    opacity: 0; /*изначально невидимо */
+    pointer-events: none;
+    transition: opacity 0.4s;
+}
+
+.modal:target {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-dialog {
+    width: 400px;
+    position: relative;
+    margin: 10% auto;
+    padding: 20px;
+    background: #f7f2e1;
+    border: 4px solid #7d4a27;
+    border-radius: 10px;
+}
+
+.close {
+    float: right;
+    font-size: 30px;
+    text-decoration: none;
+    color: #7d4a27;
+}
+
+
+/*нуж для удаления басик оформления*/
+.table-link {
+    text-decoration: none; 
+    color: #4a2c16; 
+    display: block; 
+    transition: all 0.4s ease; /*Плавность всех эффектов*/
+    outline: none;
+}
+
+
+.table-link:hover {
+    color: #fff; 
+    text-shadow: 0 0 8px #ffeb3b, 0 0 12px #eecd3d; 
+}
+
+
+.table-link img {
+    border: 3px solid transparent;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+}
+
+
+.table-link:hover img {
+    transform: scale(1.1) translateY(-5px); 
+    border-color: #eeb43f; 
+    box-shadow: 0 0 20px rgba(248, 199, 100, 0.8); 
+}
+/*Оформление модального окна(для красоты)*/
+.modal-body img {
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid #7d4a27;
+    margin-bottom: 15px;
+}
